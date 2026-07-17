@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+*.tsbuildinfo
+*-check.png
+vite.config.js
+vite.config.d.ts
